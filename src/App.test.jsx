@@ -5,6 +5,6 @@ import App from "./App";
 
 test("renders the main heading", () => {
     render(<App />);
-    const headingElement = screen.getByText(/Testing React Components/i);
+    const headingElement = screen.getByText(/Get started/i);
     expect(headingElement).toBeInTheDocument();
 });
