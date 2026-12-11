@@ -22,7 +22,7 @@ jobs:
         run: npm ci
 
       - name: ESLint Check
-        run: num run lint
+        run: npm run lint
 
       - name: Make React Build
         run: npm run build 
